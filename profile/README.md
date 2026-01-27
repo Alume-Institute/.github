@@ -1,5 +1,5 @@
 🌐 **Languages:**  
-[English](README.md) | [Português](README.pt.md) | [Español](README.es.md)
+[English](https://github.com/Alume-Institute/.github/blob/main/README.md) | [Português](https://github.com/Alume-Institute/.github/blob/main/README.pt.md) | [Español](https://github.com/Alume-Institute/.github/blob/main/README.es.md)
 
 # 🌿 ALUME Institute
 
