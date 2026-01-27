@@ -1,3 +1,6 @@
+🌐 **Languages:**  
+[English](README.md) | [Português](README.pt.md) | [Español](README.es.md)
+
 # 🌿 ALUME Institute
 
 Welcome to **ALUME Institute** — where *ancient wisdom blooms anew* in harmony with modern regenerative education.  
