@@ -1,9 +1,9 @@
 🌐 **Languages:**  
 [English](https://github.com/Alume-Institute/.github/blob/main/README.md) | [Português](https://github.com/Alume-Institute/.github/blob/main/README.pt.md) | [Español](https://github.com/Alume-Institute/.github/blob/main/README.es.md)
 
-# 🌿 ALUME Institute
+# 🌿 ALUME
 
-Welcome to **ALUME Institute** — where *ancient wisdom blooms anew* in harmony with modern regenerative education.  
+Welcome to **ALUME** — where *ancient wisdom blooms anew* in harmony with modern regenerative education.  
 We are a **non-profit institute** rooted in the **Brazilian Atlantic Forest**, dedicated to ecological knowledge, cultural regeneration, and sustainable living.
 
 🌐 Website: https://alu-me.com
