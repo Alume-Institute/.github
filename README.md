@@ -89,7 +89,7 @@ Whether you are a:
 
 There is a place for you at ALUME Institute.
 
-👉 Explore our work: https://demo.alu-me.com  
+👉 Explore ALUME Journeys: https://alu-me.com/journeys  
 👉 Learn & share knowledge via the ALUME Wiki  
 👉 Collaborate or volunteer with us  
 

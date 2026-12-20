@@ -91,7 +91,7 @@ Si eres:
 
 Hay un lugar para ti en el Instituto ALUME.
 
-👉 Conoce nuestro trabajo: https://demo.alu-me.com  
+👉 Descubre ALUME Journeys: https://alu-me.com/journeys  
 👉 Aprende y comparte conocimiento en la Wiki ALUME  
 👉 Colabora o participa como voluntario/a  
 
